@@ -9,8 +9,8 @@
 - Thông qua lộ trình học được xây dựng bài bản, **Bộ KIT Học Tập BLK Uno R3 Plus** không chỉ giúp bạn biết cách sử dụng từng linh kiện riêng lẻ mà còn hình thành tư duy thiết kế hệ thống, tạo nền tảng vững chắc để tiếp tục nghiên cứu các lĩnh vực nâng cao như **IoT, Robotics, Smart Home, Automation** và các bộ KIT chuyên sâu khác của BLK.
 
 <p align="center">
-    <img src="https://raw.githubusercontent.com/theduong6168/BLKLab/refs/heads/main/image/KIT1.png" width="380"/>
-    <img src="https://raw.githubusercontent.com/theduong6168/BLKLab/refs/heads/main/image/KIT2.png" width="380"/>
+    <img src="https://raw.githubusercontent.com/theduong6168/BLKLab/refs/heads/main/image/Plus1.png" width="380"/>
+    <img src="https://raw.githubusercontent.com/theduong6168/BLKLab/refs/heads/main/image/Plus2.jpg" width="380"/>
 </p>
 
 ---
@@ -76,7 +76,7 @@
 
 **Mô tả tổng quan:** Đây là lộ trình huấn luyện lập trình Arduino bài bản được thiết kế cấu trúc khoa học từ cấp độ "Cơ bản đến Nâng cao". Lộ trình này được tối ưu hóa đặc biệt nhằm đi kèm với **Bộ KIT Học Tập Arduino Uno R3 BLK Plus**, tuân thủ nguyên tắc giáo dục STEM trực quan: học đi đôi với hành, tiếp cận dễ hiểu và ứng dụng trực tiếp vào các dự án thực tế ngoài đời sống.
 
-<img src="https://raw.githubusercontent.com/BanLinhKien/Arduino/refs/heads/main/3_Bo_KIT_Hoc_Tap_BLK_UNO_R3_PLus/1_BLKLab_Arduino_Overview/BLKLab_02_%20T%E1%BB%95ng%20quan%20v%E1%BB%81%20Arduino%20UNO%20R3.png" />
+<img src="https://raw.githubusercontent.com/BanLinhKien/Arduino/refs/heads/main/3_Bo_KIT_Hoc_Tap_BLK_UNO_R3_PLus/1_BLKLab_Arduino_Overview/BLKLab_01_%20L%E1%BB%99%20Tr%C3%ACnh%20h%E1%BB%8Dc%20Arduino%20v%E1%BB%9Bi%20B%E1%BB%99%20KIT%20H%E1%BB%8Dc%20t%E1%BA%ADp%20Arduino%20Plus%20BLK.png" />
 
 ---
 
